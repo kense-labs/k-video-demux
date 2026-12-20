@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 音视频解复用样本读取器，保证解码时间戳 DTS 单调非降且满足 DTS <= PTS，流结束时安全终止无死等。",
+  "domain": "前帧 DTS、当前 DTS/PTS 顺序与包大小共 24 组解复用验证。",
+  "mutant": [
+    "    if req.dts < st.last_dts || req.pts < req.dts {",
+    "    if req.dts < st.last_dts {"
+  ]
+}
