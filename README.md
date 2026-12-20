@@ -1,6 +1,6 @@
 # k-video-demux
 
-K1594 · 音视频解复用 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1594 · 音视频解复用 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 音视频解复用样本读取器，保证解码时间戳 DTS 单调非降且满足 DTS <= PTS，流结束时安全终止无死等。
 
@@ -11,7 +11,7 @@ K1594 · 音视频解复用 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_demux;`：
 
 ```sh
-k add kense-labs/k-video-demux --version "^0.1.0"
+k add kense-labs/k-video-demux --version "^0.1.1"
 k lock
 k audit
 ```
