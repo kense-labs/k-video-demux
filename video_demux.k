@@ -1,7 +1,7 @@
 namespace video_demux;
 
 import std;
-import .internal.core;
+import .internal.video_demux_core;
 
 struct DemuxState {
     last_dts:     i64  = 0,
@@ -42,5 +42,5 @@ fn next_sample(st: DemuxState&, req: PacketSpec&) -> DemuxResult {
     }
     st.last_dts = req.dts;
     st.samples_read += 1;
-    return DemuxResult { ok: true, rc: 0, cts_offset: core::cts_offset(req.pts, req.dts), samples_read: st.samples_read };
+    return DemuxResult { ok: true, rc: 0, cts_offset: video_demux_core::cts_offset(req.pts, req.dts), samples_read: st.samples_read };
 }

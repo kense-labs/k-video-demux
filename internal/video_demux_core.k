@@ -1,4 +1,4 @@
-namespace core;
+namespace video_demux_core;
 
 import std;
 
