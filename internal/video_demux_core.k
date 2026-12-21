@@ -2,6 +2,6 @@ namespace video_demux_core;
 
 import std;
 
-fn cts_offset(pts: i64, dts: i64) -> i64 {
+inline fn cts_offset(pts: i64, dts: i64) -> i64 {
     return pts - dts;
 }

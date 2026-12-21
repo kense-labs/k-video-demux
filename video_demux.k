@@ -22,7 +22,7 @@ struct DemuxResult {
     samples_read: i64  = 0,
 }
 
-fn demux_diagnostic(rc: i64) -> const u8[:] {
+inline fn demux_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "demux_at_eof"; }
     if rc == 2 { return "invalid_packet_size"; }
@@ -30,7 +30,7 @@ fn demux_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn next_sample(st: DemuxState&, req: PacketSpec&) -> DemuxResult {
+inline fn next_sample(st: DemuxState&, req: PacketSpec&) -> DemuxResult {
     if st.eof {
         return DemuxResult { ok: false, rc: 1, .. };
     }
